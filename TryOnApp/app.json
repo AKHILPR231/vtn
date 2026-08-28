@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Virtual Try-On",
+    "slug": "virtual-try-on-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "We need access to your photo library so you can pick a photo of yourself and a garment to try on."
+      }
+    },
+    "android": {
+      "permissions": ["READ_MEDIA_IMAGES"]
+    }
+  }
+}
